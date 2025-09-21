@@ -1,0 +1,67 @@
+[
+  {
+    "id": "4",
+    "contractNumber": "CN-1004",
+    "name": "Laura Schneider",
+    "status": "New",
+    "ocrBirthdate": "1992-05-14",
+    "sex": "F",
+    "address": "Königsallee 45, Düsseldorf"
+  },
+  {
+    "id": "5",
+    "contractNumber": "CN-1005",
+    "name": "Markus Vogel",
+    "status": "Done",
+    "ocrBirthdate": "1984-09-09",
+    "sex": "M",
+    "address": "Friedrichstraße 100, Berlin",
+    "doneAt": "2025-09-20T09:30:00Z"
+  },
+  {
+    "id": "6",
+    "contractNumber": "CN-1006",
+    "name": "Sabine Hoffmann",
+    "status": "Escalated",
+    "ocrBirthdate": "1976-02-28",
+    "sex": "F",
+    "address": "Schildergasse 200, Köln"
+  },
+  {
+    "id": "7",
+    "contractNumber": "CN-1007",
+    "name": "Tobias Keller",
+    "status": "New",
+    "ocrBirthdate": "1988-11-17",
+    "sex": "M",
+    "address": "Zeil 10, Frankfurt am Main"
+  },
+  {
+    "id": "8",
+    "contractNumber": "CN-1008",
+    "name": "Miriam Fischer",
+    "status": "Done",
+    "ocrBirthdate": "1993-04-05",
+    "sex": "F",
+    "address": "Maximilianstraße 8, Augsburg",
+    "doneAt": "2025-09-21T08:15:00Z"
+  },
+  {
+    "id": "9",
+    "contractNumber": "CN-1009",
+    "name": "Jan Weber",
+    "status": "New",
+    "ocrBirthdate": "1980-01-22",
+    "sex": "M",
+    "address": "Große Freiheit 7, Hamburg"
+  },
+  {
+    "id": "10",
+    "contractNumber": "CN-1010",
+    "name": "Clara Lehmann",
+    "status": "Escalated",
+    "ocrBirthdate": "1987-06-30",
+    "sex": "F",
+    "address": "Prager Straße 3, Dresden"
+  }
+]
